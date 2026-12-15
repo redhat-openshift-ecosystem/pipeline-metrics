@@ -33,6 +33,7 @@
     - init
 
 - name: Create secrets
+  no_log: true
   k8s:
     state: present
     apply: true
